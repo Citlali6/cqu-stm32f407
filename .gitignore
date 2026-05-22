@@ -1,0 +1,22 @@
+# Build outputs
+csk002/Debug/
+
+# Local IDE/workspace state
+.metadata/
+csk002/.metadata/
+csk002/.settings/
+csk002/.vscode/
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+*.pyc.*
+.venv/
+codextool_src/.venv/
+
+# Measurement logs and exported plots
+serial_log*.txt
+*.log
+*_response.png
+filter_response.png
+
